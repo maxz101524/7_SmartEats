@@ -1,4 +1,4 @@
-{"generated_at": "2026-12-07T23:29:41.882983+00:00", "timezone": "America/Chicago", "rows": [
+{"generated_at": "2026-12-08T05:36:36.686020+00:00", "timezone": "America/Chicago", "rows": [
 {"option_id":1,"date":"2026-12-07","period":"Lunch","start_24":"10:30","end_24":"13:30","start":"10:30 AM","end":"1:30 PM"},
 {"option_id":1,"date":"2026-12-07","period":"Light Lunch","start_24":"13:30","end_24":"15:00","start":"1:30 PM","end":"3:00 PM"},
 {"option_id":1,"date":"2026-12-07","period":"Dinner","start_24":"16:30","end_24":"20:00","start":"4:30 PM","end":"8:00 PM"},
